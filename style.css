@@ -1,0 +1,529 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    background: #05070d;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    text-align: center;
+    padding: 35px 20px 20px;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: bold;
+    color: #00aaff;
+}
+
+.tagline {
+    color: #999;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 15px 20px;
+
+    border: 1px solid #20263a;
+    border-radius: 10px;
+
+    background: #101426;
+    color: white;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #00aaff;
+}
+
+#searchInput::placeholder {
+    color: #777;
+}
+
+
+/* =========================
+   CLIPS SECTION
+========================= */
+
+.clips {
+    padding: 30px 20px;
+}
+
+.clips h2 {
+    text-align: center;
+
+    font-size: 30px;
+
+    color: #00aaff;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   CLIP CONTAINER
+========================= */
+
+.clip-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   CLIP CARD
+========================= */
+
+.clip-card {
+    width: 100%;
+    background: #101426;
+    padding: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #1d2540;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.clip-card:hover {
+    transform: translateY(-5px);
+    border-color: #00aaff;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+.clip-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: contain;
+    background: #000;
+    border-radius: 10px;
+
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.clip-card h3 {
+    margin-top: 18px;
+    font-size: 23px;
+    color: white;
+}
+
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.clip-card p {
+    color: #aaa;
+
+    margin-top: 10px;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   DOWNLOAD BUTTON
+========================= */
+
+.download-btn {
+    display: block;
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: #00aaff;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    transition: 0.2s;
+}
+
+.download-btn:hover {
+    background: #0088cc;
+}
+
+.download-btn:active {
+    transform: scale(0.98);
+}
+.download-btn {
+    transition: 0.2s ease;
+}
+
+.download-btn:hover {
+    background: #0088cc;
+    transform: translateY(-2px);
+}
+
+.download-btn:active {
+    transform: scale(0.97);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 40px 20px;
+
+    color: #666;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .clips {
+        padding: 30px 15px;
+    }
+
+    .clip-container {
+        grid-template-columns: 1fr;
+    }
+
+    .clip-card {
+        max-width: 380px;
+
+        margin: auto;
+    }
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 25px;
+
+    background: #101426;
+    border-bottom: 1px solid #20263a;
+}
+
+nav h2 {
+    color: #00aaff;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    text-align: center;
+
+    padding:60px 20px 35px;
+
+    background:
+        linear-gradient(
+            rgba(5, 7, 13, 0.8),
+            rgba(5, 7, 13, 0.95)
+        );
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    padding: 14px 25px;
+
+    background: #00aaff;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #0088cc;
+}
+
+
+/* =========================
+   MOBILE NAV
+========================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 30px;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px 18px;
+
+    background: #101426;
+    color: white;
+
+    border: 1px solid #1d2540;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #00aaff;
+}
+
+#searchInput::placeholder {
+    color: #777;
+.filter-box {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+#animeFilter {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px 18px;
+
+    background: #101426;
+    color: white;
+
+    border: 1px solid #1d2540;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+#animeFilter:focus {
+    border-color: #00aaff;
+.clip-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 18px;
+}
+
+.clip-tags span {
+    background: #182038;
+    color: #8fd8ff;
+    border: 1px solid #263456;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+
+/* =========================
+   UPLOAD PAGE
+========================= */
+
+.upload-page {
+    width: 90%;
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.upload-page h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.upload-page > p {
+    color: #888;
+    margin-bottom: 35px;
+}
+
+#uploadForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: #101426;
+    padding: 25px;
+
+    border-radius: 15px;
+    border: 1px solid #1d2540;
+
+    text-align: left;
+}
+
+#uploadForm label {
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#uploadForm input,
+#uploadForm select {
+    width: 100%;
+    padding: 13px;
+
+    background: #080b14;
+    color: white;
+
+    border: 1px solid #263456;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+#uploadForm input:focus,
+#uploadForm select:focus {
+    border-color: #00aaff;
+}
+
+#uploadForm button {
+    margin-top: 20px;
+
+    padding: 14px;
+
+    background: #00aaff;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#uploadForm button:hover {
+    background: #0088cc;
+}
+#videoPreview {
+    width: 100%;
+    max-height: 500px;
+    margin-top: 15px;
+    border-radius: 10px;
+    background: #000;
+    object-fit: contain;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Clip - AnimeHub</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>AnimeHub</h2>
+
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Upload.html">Upload</a>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="upload-page">
+
+        <h1>Upload a Clip</h1>
+
+        <p>Add a new anime clip to your library.</p>
+
+
+        <form id="uploadForm">
+
+            <label for="clipFile">
+                Video
+            </label>
+
+            <input
+                type="file"
+                id="clipFile"
+                accept="video/mp4,video/webm"
+                required
+            >
+            <video
+    id="videoPreview"
+    controls
+    style="display: none;"
+></video>
+
+
+            <label for="character">
+                Character
+            </label>
+
+            <input
+                type="text"
+                id="character"
+                placeholder="e.g. Gojo Satoru"
+                required
+            >
+
+
+            <label for="anime">
+                Anime
+            </label>
+
+            <input
+                type="text"
+                id="anime"
+                placeholder="e.g. Jujutsu Kaisen"
+                required
+            >
+
+
+            <label for="quality">
+                Quality
+            </label>
+
+            <select id="quality">
+                <option>720p</option>
+                <option selected>1080p</option>
+                <option>1440p</option>
+                <option>4K</option>
+            </select>
+
+
+            <label for="fps">
+                FPS
+            </label>
+
+            <select id="fps">
+                <option>30FPS</option>
+                <option selected>60FPS</option>
+                <option>120FPS</option>
+            </select>
+
+
+            <button type="submit">
+                Upload Clip
+            </button>
+
+        </form>
+
+    </main>
+
+
+    <script src="Upload.js"></script>
+
+</body>
+
+</html>
