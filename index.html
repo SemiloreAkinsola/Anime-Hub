@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AnimeHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>AnimeHub</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Clips</a></li>
+            <li><a href="#">Upload.html</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>AnimeHub</h1>
+
+        <p>The home of anime resources.</p>
+
+        <button onclick="document.getElementById('clips').scrollIntoView()">
+    Browse Clips
+</button>
+
+    </section>
+    <section id="clips" class="clips">
+<div class="search-box">
+
+<div class="filter-box">
+    <select id="animeFilter">
+        <option value="all">All Anime</option>
+        <option value="jujutsu kaisen">Jujutsu Kaisen</option>
+        <option value="demon slayer">Demon Slayer</option>
+        <option value="mfwt2pgic">Mfwt2pgic</option>
+    </select>
+</div>
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search clips..."
+    >
+</div>
+    <h2>Latest Clips</h2>
+
+    <div class="clip-container">
+
+        <div class="clip-card">
+            <video class="clip-video" controls muted loop>
+    <source src="gojo.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+            <h3>Gojo Satoru</h3>
+           <div class="clip-tags">
+    <span>Jujutsu Kaisen</span>
+    <span>1080p</span>
+    <span>60FPS</span>
+</div>
+            <a href="gojo.mp4" download class="download-btn">
+    Download
+</a>
+        </div>
+
+        <div class="clip-card">
+            <video class="clip-video" controls muted loop>
+   <source src= "sukuna.mp4" type="video/mp4">
+   Your browser does not support video </video
+            <h3>Ryomen Sukuna</h3>
+            <p>Jujutsu Kaisen • 1080p • 60FPS</p>
+            <a href="sukuna.mp4" download class="download-btn">
+   Download
+</a>
+
+        </div>
+ 
+        <div class="clip-card">
+            <video class="clip-video" controls muted loop>
+   <source src= "umi.mp4" type="video/mp4">
+   Your browser does not support video </video
+            <h3>Umi Asanagi</h3>
+            <p>Mfwt2pgic • 1080p • 60FPS</p>
+            <a href="umi.mp4" download class="download-btn">
+   Download
+</a>
+    </div>
+
+        </div>
+ 
+        <div class="clip-card">
+            <video class="clip-video" controls muted loop>
+   <source src= "muichiro.mp4" type="video/mp4">
+   Your browser does not support video </video
+            <h3>Muichiro Tokito</h3>
+            <p>demon slayer • 1080p • 60FPS</p>
+            <a href="muichiro.mp4" download class="download-btn">
+   Download
+</a>
+    </div>
+</section>
+
+    <script src="Script.js"></script>
+
+</body>
+
+</html>
